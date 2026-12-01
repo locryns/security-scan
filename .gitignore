@@ -1,0 +1,18 @@
+# Scan outputs must never be committed
+security-scan-reports/
+report.md
+findings.json
+commands.log
+artifacts/
+tools/
+*.raw
+*.lime
+*.dmp
+*.mem
+*.evtx
+*.zip
+*.tar.gz
+
+# OS noise
+.DS_Store
+Thumbs.db
