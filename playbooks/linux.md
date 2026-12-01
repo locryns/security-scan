@@ -6,6 +6,13 @@ derivatives, Arch. x86_64 and ARM64.
 Save every output under `artifacts/<section>/`. Commands marked `[root]` need
 `sudo`. Ask the operator before the first `sudo`.
 
+Set the output variable once, and reuse it in every later command:
+
+```sh
+OUT="$HOME/security-scan-reports/$(hostname -s)-$(date -u +%Y%m%dT%H%M%SZ)"
+mkdir -p "$OUT/artifacts" "$OUT/tools"
+```
+
 Detect the family once and use the matching commands:
 
 ```sh

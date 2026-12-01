@@ -13,6 +13,7 @@ Use it only on machines you own or are authorized to investigate.
 
 | File | Role |
 |---|---|
+| `START.md` | Machine preparation and launch prompt |
 | `AGENTS.md` | Common protocol: hard rules, phases, severity, verdict, report format. Codex loads it automatically |
 | `playbooks/macos.md` | macOS checks, standard and deep levels |
 | `playbooks/windows.md` | Windows checks, standard and deep levels |
